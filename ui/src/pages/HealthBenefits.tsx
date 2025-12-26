@@ -10,67 +10,60 @@ const benefits = [
   {
     icon: Shield,
     title: 'Immune Support',
-    description: 'Moringa and turmeric work together to strengthen your body\'s natural defenses. Moringa provides 7x more Vitamin C than oranges, while turmeric offers powerful immune-boosting compounds.',
-    details: ['Moringa: 7x more Vitamin C than oranges', 'Turmeric: Curcumin supports immune function', 'Powerful antioxidant properties'],
+    description: 'Moringa and Black Seed Oil are powerhouses for your immune system. Moringa provides 7x more Vitamin C than oranges, while Black Seed Oil contains thymoquinone, a potent compound for natural defense.',
+    details: ['Moringa: 7x more Vitamin C than oranges', 'Black Seed Oil: Rich in thymoquinone', 'Synergistic immune support'],
     image: moringaCapsules,
   },
   {
     icon: Heart,
-    title: 'Heart Health',
-    description: 'Turmeric\'s curcumin and moringa\'s heart-healthy nutrients work together to support cardiovascular function and maintain healthy cholesterol levels.',
-    details: ['Turmeric: Anti-inflammatory for heart health', 'Moringa: Supports healthy blood pressure', 'Rich in heart-protective nutrients'],
+    title: 'Cellular Health',
+    description: 'Frankincense oil, the "King of Oils", is renowned for supporting healthy cellular function. Combined with the antioxidant power of Myrrh, it provides comprehensive support for your body\'s longevity.',
+    details: ['Frankincense: Supports cellular health', 'Myrrh: Powerful antioxidant properties', 'Ancient healing wisdom'],
     image: moringaTea,
   },
   {
     icon: Brain,
-    title: 'Cognitive Function',
-    description: 'Moringa\'s neuroprotective compounds and turmeric\'s brain-boosting properties support memory, focus, and mental clarity.',
-    details: ['Moringa: Enhanced mental focus', 'Turmeric: Neuroprotective benefits', 'Supports memory function'],
+    title: 'Skin & Hair Vitality',
+    description: 'Our Moringa Seed Oil and Antigray Hair Oil work together to nourish your external beauty from the roots. Rich in vitamins and minerals, they provide the building blocks for healthy hair and glowing skin.',
+    details: ['Moringa Oil: Deep hydration for skin', 'Antigray Oil: Supports natural pigment', 'Nutrient-rich topical care'],
     image: moringaPowder,
   },
   {
     icon: Zap,
-    title: 'Digestive Wellness',
-    description: 'Ginger and dandelion root work in harmony to support healthy digestion, reduce bloating, and promote gut health naturally.',
-    details: ['Ginger: Soothes digestive discomfort', 'Dandelion: Supports liver function', 'Natural digestive aid'],
+    title: 'Natural Energy',
+    description: 'Moringa leaf and powder provide a natural, non-jittery energy boost. Packed with 90+ nutrients, it provides the essential fuel your body needs to perform at its best throughout the day.',
+    details: ['90+ essential nutrients', 'Natural, sustained energy', 'Rich in iron and magnesium'],
     image: moringaCapsules,
   },
   {
     icon: Sun,
-    title: 'Natural Detox',
-    description: 'Dandelion root and ginger support your body\'s natural detoxification processes, helping to cleanse and rejuvenate from within.',
-    details: ['Dandelion: Liver cleansing properties', 'Ginger: Promotes healthy circulation', 'Natural detoxification support'],
+    title: 'Ayurvedic Wellness',
+    description: 'Sesame oil is the traditional choice for Ayurvedic oil pulling and massage. It helps draw out impurities and nourishes the skin, promoting holistic wellness from within.',
+    details: ['Traditional oil pulling choice', 'Rich in Vitamin E and antioxidants', 'Ideal for warming massage'],
     image: moringaTea,
-  },
-  {
-    icon: Beaker,
-    title: 'Nutrient Powerhouse',
-    description: 'Moringa is one of the most nutrient-dense plants on Earth, while turmeric, ginger, and dandelion add their unique nutritional profiles for comprehensive wellness.',
-    details: ['Moringa: 90+ nutrients and 46 antioxidants', 'Complete protein source', 'Rich mineral content from multiple herbs'],
-    image: moringaPowder,
   },
 ];
 
 const researchHighlights = [
-  {
-    title: 'Turmeric & Anti-Inflammation',
-    source: 'Journal of Clinical Medicine, 2017',
-    finding: 'Curcumin in turmeric has shown significant anti-inflammatory effects, supporting joint health and reducing inflammation markers.',
-  },
   {
     title: 'Moringa Antioxidant Power',
     source: 'Journal of Food Science and Technology, 2014',
     finding: 'Moringa leaves showed significantly higher antioxidant activity compared to common vegetables, protecting cells from oxidative stress.',
   },
   {
-    title: 'Ginger Digestive Support',
-    source: 'World Journal of Gastroenterology, 2014',
-    finding: 'Ginger has been shown to support healthy digestion, reduce nausea, and promote gastrointestinal comfort.',
+    title: 'Black Seed Oil Immunity',
+    source: 'Phytotherapy Research, 2011',
+    finding: 'Thymoquinone in Black Seed Oil has shown significant potential in supporting immune response and managing inflammation.',
   },
   {
-    title: 'Dandelion Liver Health',
-    source: 'Journal of Medicinal Food, 2010',
-    finding: 'Dandelion root supports liver function and natural detoxification processes, helping maintain healthy liver enzymes.',
+    title: 'Frankincense & Cellular Health',
+    source: 'Journal of Traditional and Complementary Medicine, 2017',
+    finding: 'Frankincense oil has been studied for its ability to support healthy cellular function and its calming effects on the nervous system.',
+  },
+  {
+    title: 'Sesame Oil for Oral Health',
+    source: 'Journal of Indian Society of Periodontology, 2014',
+    finding: 'Oil pulling with sesame oil was found to be as effective as chlorhexidine in reducing plaque-induced gingivitis.',
   },
 ];
 
@@ -89,8 +82,8 @@ const HealthBenefits = () => {
               <span className="block">Nature's Finest Herbs</span>
             </h1>
             <p className="text-xl text-primary-foreground/80">
-              Discover the remarkable health benefits of moringa, turmeric, ginger, 
-              dandelion, and more - backed by traditional wisdom and modern scientific research.
+              Discover the remarkable health benefits of moringa, black seed oil, frankincense, 
+              myrrh, and more - backed by traditional wisdom and modern scientific research.
             </p>
           </div>
         </div>
@@ -107,9 +100,10 @@ const HealthBenefits = () => {
               Nature's Healing Power
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              From moringa's incredible nutrient density to turmeric's anti-inflammatory 
-              properties, ginger's digestive support, and dandelion's detox benefits - 
-              discover how these powerful herbs can transform your wellness.
+              From moringa's incredible nutrient density to the legendary healing 
+              properties of black seed oil, and the therapeutic benefits of 
+              frankincense, myrrh, and sesame oil - discover how these powerful 
+              natural offerings can transform your wellness.
             </p>
           </div>
 
@@ -195,7 +189,7 @@ const HealthBenefits = () => {
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
             Start your wellness journey with our premium organic herbal products - 
-            from moringa and turmeric to ginger, dandelion, and more.
+            from moringa and black seed oil to frankincense, myrrh, and more.
           </p>
           <Link to="/products">
             <Button className="btn-hero">

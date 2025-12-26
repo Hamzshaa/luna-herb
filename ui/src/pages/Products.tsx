@@ -152,8 +152,9 @@ const Products = () => {
               Our Products
             </h1>
             <p className="text-lg text-muted-foreground">
-              Discover our complete range of premium organic herbal products - 
-              from moringa and turmeric to ginger, dandelion, and more
+              Discover our complete range of premium organic products - 
+              from moringa and black seed oil to precious frankincense, 
+              myrrh, and specialized hair care.
             </p>
           </div>
         </div>

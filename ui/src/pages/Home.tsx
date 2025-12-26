@@ -46,9 +46,9 @@ const Home = () => {
             </h1>
 
             <p className="text-xl text-muted-foreground max-w-xl">
-              Discover the power of nature's finest herbs - from moringa and turmeric 
-              to ginger and dandelion. Handcrafted with care, sourced sustainably for 
-              your wellness journey.
+              Discover the power of nature's finest offerings - from moringa and 
+              black seed oil to frankincense and myrrh. Handcrafted with care, 
+              sourced sustainably for your wellness journey.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-4">
@@ -111,14 +111,14 @@ const Home = () => {
               <p className="text-lg text-muted-foreground leading-relaxed">
                 At Luna Herb, we believe in the healing power of nature. Our
                 journey began with a simple mission: to bring the finest organic
-                herbal products - from moringa and turmeric to ginger, dandelion, 
-                and beyond - directly from sustainable farms to your doorstep.
+                offerings - from moringa and black seed oil to frankincense, 
+                myrrh, and more - directly from sustainable farms to your doorstep.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 Every product is carefully selected and tested to ensure the
                 highest quality. We work directly with farmers who share our
                 commitment to organic practices and environmental stewardship, 
-                bringing you a diverse range of nature's most powerful herbs.
+                bringing you a diverse range of nature's most powerful offerings.
               </p>
               <Link to="/about">
                 <Button className="btn-golden">
@@ -167,8 +167,8 @@ const Home = () => {
               Our Bestsellers
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Discover our most loved products, crafted with premium organic
-              herbs and ingredients for your daily wellness routine.
+              Discover our most loved products, from premium moringa and black 
+              seed oil to specialized hair care and ancient essential oils.
             </p>
           </div>
 

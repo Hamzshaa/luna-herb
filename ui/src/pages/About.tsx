@@ -36,7 +36,8 @@ const About = () => {
             <p className="text-xl text-muted-foreground">
               From a small family farm to a trusted wellness brand, discover
               how Luna Herb is transforming lives through the power of nature's 
-              finest herbs - moringa, turmeric, ginger, dandelion, and beyond.
+              finest offerings - from moringa and black seed oil to precious 
+              essential oils like frankincense and myrrh.
             </p>
           </div>
         </div>
@@ -57,10 +58,10 @@ const About = () => {
               <p className="text-muted-foreground leading-relaxed">
                 After years of studying modern nutritional science alongside
                 traditional practices, Luna discovered the incredible power of 
-                nature's herbs - from moringa's nutrient density to turmeric's 
-                anti-inflammatory properties, ginger's digestive support, and 
-                dandelion's detox benefits. Today, Luna Herb sources the finest 
-                organic herbs from sustainable farms around the world.
+                nature's bounty - from moringa's nutrient density to the 
+                legendary healing properties of black seed oil, and the 
+                therapeutic benefits of frankincense and myrrh. Today, Luna Herb 
+                sources the finest organic ingredients from sustainable farms.
               </p>
             </div>
 
@@ -172,12 +173,12 @@ const About = () => {
       <section className="section-padding">
         <div className="container-custom text-center">
           <h2 className="font-display text-4xl font-bold mb-4">
-            Experience theLuna Herb Difference
+            Experience the Luna Herb Difference
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
             Join our community of wellness enthusiasts and discover why
             thousands trust Luna Herb for their daily health needs with our 
-            diverse range of premium organic herbs.
+            diverse range of premium organic moringa, black seed oil, and essential oils.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link to="/products">
