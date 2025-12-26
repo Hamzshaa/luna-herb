@@ -1,0 +1,31 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react-swc";
+import path from "path";
+
+// https://vitejs.dev/config/
+export default defineConfig(({ mode }) => ({
+  plugins: [react()],
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
+    },
+  },
+  esbuild:
+    mode === "production"
+      ? {
+          drop: ["console", "debugger"],
+        }
+      : {},
+  // base: mode === "development" ? "" : "/static/",
+  // build: {
+  //   outDir: "../backend/core/static",
+  //   assetsDir: "assets",
+  //   rollupOptions: {
+  //     output: {
+  //       assetFileNames: "assets/[name]-[hash][extname]",
+  //       chunkFileNames: "assets/[name]-[hash].js",
+  //       entryFileNames: "assets/[name]-[hash].js",
+  //     },
+  //   },
+  // },
+}));
